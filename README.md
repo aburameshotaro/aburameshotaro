@@ -131,6 +131,5 @@ I value:
 ## Contact
 
 - LinkedIn: www.linkedin.com/in/sebastian-tomczok
-- GitHub: github.com/aburameshotaro
 
 Thanks for visiting my profile.
