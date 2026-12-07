@@ -128,14 +128,6 @@ I value:
 
 ---
 
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aburameshotaro&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aburameshotaro&layout=compact)
-
----
-
 ## Contact
 
 - LinkedIn: www.linkedin.com/in/sebastian-tomczok
